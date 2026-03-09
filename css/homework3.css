@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  line-height: 1.8em;
+  font-size: 16px;
+  font-family: "lato", sans-serif;
+  font-weight: 400;
+  color: #666;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  background-color: #000;
+  padding: 5px;
+}
+
+header div {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+header nav .ul {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  list-style-type: none;
+  margin: 0;
+  align-items: center;
+}
+
+header nav .ul .details .details_list {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  justify-items: center;
+}
+
+header nav .ul li {
+  padding: 8px;
+}
+
+a {
+  color: white;
+}
+
+.img1 {
+  background-image: url("../img/Third_slide.jpg");
+  min-height: 100%;
+  width: 100%;
+}
+.img2 {
+  background-color: white;
+  min-height: 400px;
+}
+
+.img3 {
+  background-color: black;
+  min-height: 400px;
+}
+
+.img1,
+.img2,
+.img3 {
+  position: relative;
+  background-position: center;
+  background-size: cover;
+
+  background-attachment: fixed;
+}
+
+.imgtext {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  text-align: center;
+  color: #000000;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+section {
+  text-align: center;
+  color: black;
+  padding: 50px 80px;
+}
+
+.div_container {
+  display: flex;
+  flex-direction: row;
+  gap: 9px;
+  margin-top: 10px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  padding: 10px;
+  font-weight: bold;
+  color: rgb(239, 238, 238);
+  margin-top: 50px;
+}
+
+.first_div {
+  width: 33.333%;
+  height: 200px;
+  background-color: #000;
+  border-radius: 10px;
+  padding-top: 4px;
+  text-align: center;
+  text-wrap: wrap;
+}
+
+.second_div {
+  width: 33.333%;
+  height: 200px;
+  background-color: #000;
+  border-radius: 10px;
+  padding: 4px;
+  text-align: center;
+  text-wrap: wrap;
+}
+
+.third_div {
+  width: 33.333%;
+  height: 200px;
+  background-color: #000;
+  border-radius: 10px;
+  padding: 4px;
+  text-align: center;
+  text-wrap: wrap;
+}
+
+.first_child_div {
+  background-color: rgb(136, 136, 78);
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  margin-left: 5px;
+  margin-top: 5px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.center {
+  text-align: center;
+  color: black;
+}
+
+.background {
+  background-color: gray;
+}
+
+.third_style {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px;
+  color: white;
+}
+
+.inside_third_style {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-left: 30px;
+}
+
+.inside_third_style h3 {
+  color: rgb(241, 122, 3);
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+}
+
+.inside_third_style h1 {
+  color: rgb(229, 227, 223);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.animation_color {
+  padding: 20px;
+  background-color: burlywood;
+  border-radius: 10px;
+  color: black;
+  line-height: 1em;
+  margin-bottom: 0px;
+}
+
+.animation_color h3 {
+  color: black;
+  margin-bottom: 10px;
+}
+
+.animation_color2 {
+  padding: 20px;
+  background-color: burlywood;
+  border-radius: 10px;
+  color: black;
+  line-height: 1em;
+  margin-top: 20px;
+}
+
+.animation_color2 h3 {
+  color: black;
+  margin-bottom: 10px;
+}
+
+.inside_third_style2 {
+  margin-top: 30px;
+}
+
+.orange {
+  color: orange;
+}
+
+.fourth_style_container {
+  display: flex;
+  flex-direction: row;
+  padding: 10px;
+  justify-content: space-evenly;
+}
+
+.fourth_style_container .fourth_style {
+  width: 33.333%;
+  height: 200px;
+  background-color: rgb(234, 198, 198);
+  border-radius: 10px;
+  padding-top: 4px;
+  text-align: center;
+  text-wrap: wrap;
+  margin: 10px;
+  font-size: 10px;
+  line-height: 25px;
+  font-weight: bold;
+}
+
+.fourth_style_container .fourth_style h2 {
+  color: black;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.fourth_style_container .fourth_style button {
+  background-color: orange;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+.fourth_style_section {
+  display: flex;
+  justify-content: space-between;
+  place-items: center;
+  gap: 1rem;
+}
+
+.section_div {
+  padding: 10px;
+  text-align: justify;
+}
+
+.section_div h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}

@@ -1,0 +1,31 @@
+/* fieldset {
+  display: flex;
+  justify-content: space-around;
+} */
+
+html,
+body {
+  font: 2rem;
+  /* min-width: 400px;
+  min-height: 100%; */
+}
+
+.first_div {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  font-size: 12px;
+}
+
+.red_center {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
+
+.second_div,
+.third_div,
+.fourth_div {
+  display: flex;
+  justify-content: space-between;
+}

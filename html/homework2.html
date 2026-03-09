@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML FORM</title>
+    <link rel="stylesheet" href="css/homework2.css">
+    <link rel="shortcut icon" href="/img/picture.png" type="image/x-icon">
+     <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+  </head>
+  <body>
+    <div><span><i class="ri-menu-line"></i></span>Menu</div>
+    
+    <div class="first_div">
+      <p>
+      <b>
+        School of Management <br />
+        PhD Scholarship Application <br />
+        2016 - 2017 Application Form
+      </b>
+    </p>
+    <span class = "red_center">Application Deadline: 4PM on Tuesday 2nd February 2016</span>
+    </div>
+
+    <form action="">
+      <fieldset>
+        <p>
+          <b><i> 1: &nbsp; Name & Date of Birth</i></b>
+        </p>
+        <div class="second_div">
+        <label for="title">Title</label>
+        <input type="text" name="title" id="title" required />
+        <label for="first_name">First Name(s)</label>
+        <input type="text" name="first_name" id="first_name" required />
+        <label for="last_name">Last Name</label>
+        <input type="text" name="last_name" id="last_name" required />
+        <label for="date">Date of birth</label>
+        <input type="date" name="date" id="date" />
+        </div>
+      </fieldset>
+      <br />
+      <fieldset>
+        <p>
+          <b
+            ><i>2: &nbsp; Contact details <br />CORRESPONDENCE ADDRESS</i></b
+          >
+        </p>
+        <div class = "third_div">
+          <label for="address">Address</label>
+          <input type="text" name="address" id="address" required />
+          <label for="address">Address</label>
+          <input type="text" name="address" id="address" required />
+          <label for="address">Address</label>
+          <input type="text" name="address" id="address" required />
+          <label for="postcode">Postcode</label>
+          <input type="number" name="postcode" id="postcode" />
+          <label for="country">Country</label>
+          <select name="country" id="country">
+            <optgroup label="Africa">
+              <option value="nigeria">Nigeria</option>
+              <option value="ghana">Ghana</option>
+              <option value="cameroon">Cameroon</option>
+            </optgroup>
+
+            <optgroup label="Asia">
+              <option value="china">China</option>
+              <option value="rusia">Rusia</option>
+              <option value="korea">Korea</option>
+            </optgroup>
+
+            <optgroup label="America">
+              <option value="canada">Canada</option>
+              <option value="california">California</option>
+              <option value="canada">Canada</option>
+            </optgroup>
+            <optgroup label="Others">
+              <option value="germany">Germany</option>
+              <option value="japan">Japan</option>
+            </optgroup>
+          </select>
+          <label for="telephone">Telephone</label>
+          <input
+            type="tel"
+            name="phone"
+            id="telephone"
+            placeholder="+234 --- --- --- 000"
+            pattern="[0-9]{3}[0-9]{3}[0-9]{4}"
+            required
+          />
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" required />
+        </div>
+
+        <p>
+          <b><i>ALTERNATIVE ADDRESS</i></b>
+        </p>
+        <div class="fourth_div">
+          <label for="address">Address</label>
+          <input type="text" name="address" id="address" required />
+          <label for="address">Address</label>
+          <input type="text" name="address" id="address" required />
+          <label for="address">Address</label>
+          <input type="text" name="address" id="address" required />
+          <label for="postcode">Postcode</label>
+          <input type="number" name="postcode" id="postcode" />
+          <label for="country">Country</label>
+          <select name="country" id="country">
+            <optgroup label="Africa">
+              <option value="nigeria">Nigeria</option>
+              <option value="ghana">Ghana</option>
+              <option value="cameroon">Cameroon</option>
+            </optgroup>
+
+            <optgroup label="Asia">
+              <option value="china">China</option>
+              <option value="rusia">Rusia</option>
+              <option value="korea">Korea</option>
+            </optgroup>
+
+            <optgroup label="America">
+              <option value="canada">Canada</option>
+              <option value="california">California</option>
+              <option value="canada">Canada</option>
+            </optgroup>
+            <optgroup label="Others">
+              <option value="germany">Germany</option>
+              <option value="japan">Japan</option>
+            </optgroup>
+          </select>
+          <label for="telephone">Telephone</label>
+          <input
+            type="tel"
+            name="phone"
+            id="telephone"
+            placeholder="+234 --- --- --- 000"
+            pattern="[0-9]{3}[0-9]{3}[0-9]{4}"
+            required
+          />
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" required />
+        </div>
+      </fieldset>
+      <br />
+      <fieldset class="next_div">
+        <p>
+          <b><i>3: &nbsp; Student Classification</i></b>
+        </p>
+        <p>
+          Fee Status: &nbsp;
+          <label for="home/eu">Home/Eu</label>
+          <input type="checkbox" name="home/eu" id="home/eu" value="Home/Eu" />
+
+          <label for="overseas">Overseas</label>
+          <input type="checkbox" name="overseas" id="overseas" />
+        </p>
+        <!-- <p>
+          <label for="overseas">Overseas</label>
+          <input type="checkbox" name="overseas" id="overseas" />
+        </p> -->
+        <p>
+          Mode of study: &nbsp;
+          <label for="fulltime">Full Time</label>
+          <input type="checkbox" name="fulltime" id="fulltime" />
+          <label for="parttime">Part Time</label>
+          <input type="checkbox" name="parttime" id="parttime" />
+        </p>
+
+        <p>
+          Registration status: &nbsp;
+          <label for="mphil">MPhil</label>
+          <input type="checkbox" name="mphil" id="mphil" />
+          <label for="mphil/phD">MPhil/PhD</label>
+          <input type="checkbox" name="mphil/phD" id="mphil/phD" />
+        </p>
+        <p>
+            Start date:
+        </p>
+      </fieldset>
+    </form>
+
+    <p><b><i>4: &nbsp; Please list any other funding you have applied for and how much</i></b></p>
+
+    <p>
+        source of funding applied for:
+        <ol type="a">
+            <li>-----------------</li>
+            <li>-----------------</li>
+            <li>-----------------</li>
+        </ol>
+    </p>
+    <p>
+        Amount:
+        <ul style="list-style-type: none;">
+            <li>------------------</li>
+            <li>------------------</li>
+            <li>------------------</li>
+        </ul>
+    </p>
+  </body>
+</html>

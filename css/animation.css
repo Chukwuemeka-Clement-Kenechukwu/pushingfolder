@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.grass,
+.sky,
+.road {
+  position: relative;
+}
+
+.sky {
+  height: 40%;
+  background-color: skyblue;
+  text-align: center;
+}
+
+.grass {
+  height: 30%;
+  background-color: seagreen;
+}
+
+.road {
+  height: 30%;
+  background-color: dimgray;
+  border-top: 10px solid grey;
+  border-bottom: 10px solid grey;
+  width: 100%;
+}
+.lines {
+  border: 5px dashed #fff;
+  width: 100%;
+  position: absolute;
+  top: 45%;
+}
+
+/* Element to Animate */
+.animate {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  animation-name: drive;
+  animation-duration: 5s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.animate2 {
+  position: absolute;
+  top: 90px;
+  left: 0;
+  animation-name: drive;
+  animation-duration: 5s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  z-index: 2;
+}
+
+.animate3 {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  z-index: 1;
+  animation-name: drive2;
+  animation-duration: 5s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  /* animation-direction:; */
+}
+@keyframes drive {
+  from {
+    transform: translateX(-200px);
+  }
+  to {
+    transform: translateX(1800px);
+  }
+}
+
+@keyframes drive2 {
+  from {
+    transform: translate(1200px);
+  }
+  to {
+    transform: translate(-1800px);
+  }
+}
